@@ -1,0 +1,689 @@
+/* =========================================
+   HERO MAIN SECTION
+   ========================================= */
+
+/* Hero section ka overall layout. */
+.hero {
+  width: 100%; /* Full browser width cover karega. */
+
+  min-height: calc(100vh - 90px);
+  /* Navbar ki height minus karke remaining screen cover karega. */
+
+  padding: 80px 8%; /* Content ke around spacing. */
+
+  display: grid; /* Two-column layout create karenge. */
+
+  grid-template-columns: 1.1fr 0.9fr;
+  /* Left content ko thori zyada width aur right visual ko baaki width. */
+
+  align-items: center; /* Dono columns vertically center honge. */
+
+  gap: 50px; /* Dono columns ke darmiyan spacing. */
+
+  position: relative; /* Background effects ke liye positioning reference. */
+
+  overflow: hidden; /* Screen se bahar jane wale effects hide honge. */
+
+  background: #050808; /* Brand ka black background. */
+}
+
+
+/* =========================================
+   BACKGROUND GLOW EFFECTS
+   ========================================= */
+
+/* Dono decorative glow elements ki common styling. */
+.hero-glow {
+  position: absolute; /* Hero ke andar freely position honge. */
+
+  border-radius: 50%; /* Circular glow shape. */
+
+  filter: blur(100px); /* Light ko soft aur spread karega. */
+
+  pointer-events: none; /* Mouse interaction block nahi hogi. */
+}
+
+/* Emerald green background glow. */
+.hero-glow-one {
+  width: 350px;
+  height: 350px;
+
+  background: rgba(0, 201, 141, 0.12);
+
+  top: 10%;
+  left: -150px;
+}
+
+/* Cyan blue background glow. */
+.hero-glow-two {
+  width: 350px;
+  height: 350px;
+
+  background: rgba(0, 207, 255, 0.09);
+
+  right: -150px;
+  bottom: 0;
+}
+
+/* =========================================
+   AMBIENT NEON PARTICLES
+   ========================================= */
+
+.hero-particles-container {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hero-particle {
+  position: absolute;
+  border-radius: 50%;
+  background: #00c98d;
+  box-shadow: 0 0 10px #00c98d, 0 0 20px rgba(0, 201, 141, 0.8);
+}
+
+.hero-particle:nth-child(even) {
+  background: #00cfff;
+  box-shadow: 0 0 10px #00cfff, 0 0 20px rgba(0, 207, 255, 0.8);
+}
+
+
+/* =========================================
+   HERO CONTENT
+   ========================================= */
+
+/* Left side ke content ko foreground mein rakhenge. */
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* Welcome label ki styling. */
+.hero-label {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  color: #b8c5c1;
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+  letter-spacing: 2px;
+
+  margin-bottom: 25px;
+}
+
+/* Welcome label ke saath green status indicator. */
+.status-dot {
+  width: 8px;
+
+  height: 8px;
+
+  border-radius: 50%;
+
+  background: #00c98d;
+
+  box-shadow: 0 0 12px #00c98d;
+}
+
+
+/* =========================================
+   MAIN HEADING
+   ========================================= */
+
+/* Hero ki main heading. */
+.hero-content h1 {
+  font-size: clamp(45px, 5.5vw, 82px);
+
+  font-weight: 900;
+
+  line-height: 1.08;
+
+  letter-spacing: -3px;
+
+  color: #ffffff;
+
+  margin-bottom: 25px;
+}
+
+/* Heading ke highlighted word ka color. */
+.hero-content h1 span {
+  color: #00c98d;
+
+  text-shadow: 0 0 25px rgba(0, 201, 141, 0.18);
+}
+
+
+/* =========================================
+   DESCRIPTION
+   ========================================= */
+
+/* Introduction paragraph ki styling. */
+.hero-description {
+  max-width: 540px;
+
+  color: #aab8b3;
+
+  font-size: 16px;
+
+  line-height: 1.9;
+
+  margin-bottom: 35px;
+}
+
+
+/* =========================================
+   HERO BUTTONS
+   ========================================= */
+
+/* Buttons ko ek row mein arrange karenge. */
+.hero-buttons {
+  display: flex;
+
+  align-items: center;
+
+  gap: 18px;
+
+  flex-wrap: wrap;
+}
+
+/* Dono buttons ki common styling - works for both <a> and <button> */
+.hero-buttons a,
+.hero-buttons button {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  padding: 15px 24px;
+
+  border-radius: 6px;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  text-decoration: none;
+
+  border: none;
+
+  cursor: pointer;
+
+  font-family: inherit;
+
+  transition: all 0.3s ease;
+}
+
+/* Primary button ki styling. */
+.hero-btn-primary {
+  background: #00c98d;
+
+  color: #050808;
+
+  border: 1px solid #00c98d;
+}
+
+/* Primary button hover effect. */
+.hero-btn-primary:hover {
+  background: #00cfff;
+
+  border-color: #00cfff;
+
+  transform: translateY(-4px);
+
+  box-shadow: 0 8px 25px rgba(0, 201, 141, 0.2);
+}
+
+/* Secondary button ki styling. */
+.hero-btn-secondary {
+  color: #ffffff;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  background: transparent;
+}
+
+/* Secondary button hover effect. */
+.hero-btn-secondary:hover {
+  border-color: #00c98d;
+
+  color: #00c98d;
+
+  transform: translateY(-4px);
+}
+
+/* Magnetic button base styles - prevents layout shift during animation */
+.magnetic-btn {
+  position: relative;
+  will-change: transform;
+}
+
+
+/* =========================================
+   CREATOR IDENTITY
+   ========================================= */
+
+/* Created by text ki styling. */
+.hero-creator {
+  margin-top: 45px;
+
+  color: #7d8984;
+
+  font-size: 11px;
+
+  font-weight: 600;
+
+  letter-spacing: 2px;
+}
+
+/* Creator name highlight. */
+.hero-creator span {
+  color: #00c98d;
+
+  margin-left: 5px;
+}
+
+
+/* =========================================
+   RIGHT SIDE LOGO VISUAL
+   ========================================= */
+
+/* Logo aur orbit effects ka container. */
+.hero-visual {
+  position: relative;
+
+  min-height: 420px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  z-index: 1;
+}
+
+/* Original logo image ki styling. */
+/* Icon-only logo ki styling. */
+.hero-logo {
+  position: relative; /* Logo ki positioning control karega. */
+
+  z-index: 2; /* Logo neon orbit ke upar rahega. */
+
+  width: 230px; /* Icon ka desktop size. */
+
+  height: 230px; /* Icon ki height. */
+
+  object-fit: contain; /* Logo distort nahi hoga. */
+
+  filter: drop-shadow(0 0 25px rgba(0, 201, 141, 0.25));
+  /* Logo ke around subtle emerald glow. */
+
+  animation: logoFloat 4s ease-in-out infinite;
+  /* Logo halki floating animation karega. */
+}
+
+/* Logo ki floating animation. */
+@keyframes logoFloat {
+  0%, 100% {
+    transform: translateY(0); /* Normal position. */
+  }
+
+  50% {
+    transform: translateY(-10px); /* Halkasa upar move karega. */
+  }
+}
+
+/* Logo ke neeche tagline. */
+.hero-logo-caption {
+  color: #00c98d;
+
+  font-size: 10px;
+
+  letter-spacing: 4px;
+
+  margin-top: 30px;
+
+  text-align: center;
+}
+
+
+/* =========================================
+   FUTURISTIC NEON ORBIT SYSTEM
+   ========================================= */
+
+/* Logo ke peeche glowing energy effect. */
+.hero-logo-glow {
+  position: absolute; /* Logo ke relative background position. */
+
+  width: 300px; /* Glow ki width. */
+
+  height: 300px; /* Glow ki height. */
+
+  border-radius: 50%; /* Circular glow shape. */
+
+  background: radial-gradient(
+    circle,
+    rgba(0, 201, 141, 0.20) 0%,
+    rgba(0, 207, 255, 0.08) 45%,
+    transparent 75%
+  );
+  /* Center mein green aur cyan light blend hogi. */
+
+  filter: blur(35px); /* Light ko soft aur spread karega. */
+
+  z-index: 0; /* Logo aur orbit ke peeche rahega. */
+
+  animation: logoGlow 4s ease-in-out infinite alternate;
+  /* Glow ki brightness continuously change hogi. */
+}
+
+
+/* Pehli emerald orbit ring. */
+.hero-orbit-one {
+  position: absolute; /* Hero visual ke center mein position. */
+
+  width: 390px; /* Ring ki width. */
+
+  height: 390px; /* Ring ki height. */
+
+  border: 1px solid rgba(0, 201, 141, 0.30);
+  /* Subtle emerald ring. */
+
+  border-radius: 50%; /* Perfect circular shape. */
+
+  box-shadow:
+    0 0 12px rgba(0, 201, 141, 0.12),
+    inset 0 0 12px rgba(0, 201, 141, 0.08);
+  /* Ring ke andar aur bahar subtle neon glow. */
+
+  animation: orbitRotate 12s linear infinite;
+  /* Ring continuously clockwise rotate karegi. */
+}
+
+
+/* Doosri cyan orbit ring. */
+.hero-orbit-two {
+  position: absolute; /* Same center ke around position. */
+
+  width: 470px; /* Doosri ring pehli se badi hogi. */
+
+  height: 470px; /* Ring ki height. */
+
+  border: 1px solid rgba(0, 207, 255, 0.22);
+  /* Cyan blue border. */
+
+  border-radius: 50%; /* Circular shape. */
+
+  box-shadow: 0 0 15px rgba(0, 207, 255, 0.10);
+  /* Cyan neon glow. */
+
+  animation: orbitRotate 18s linear infinite reverse;
+  /* Doosri ring opposite direction mein rotate karegi. */
+}
+
+
+/* Emerald ring ka moving neon particle. */
+.hero-orbit-one::after {
+  content: ""; /* Neon particle create karega. */
+
+  position: absolute; /* Particle ring ke relative position hoga. */
+
+  width: 12px; /* Particle ki width. */
+  height: 12px; /* Particle ki height. */
+
+  top: 0; /* Particle ring ke bilkul upper edge par hoga. */
+  left: 50%; /* Particle horizontally center mein hoga. */
+
+  transform: translate(-50%, -50%);
+  /* Particle ko ring ke edge par perfectly center karega. */
+
+  border-radius: 50%; /* Particle circular hoga. */
+
+  background: #00ffb3; /* Bright emerald neon color. */
+
+  box-shadow:
+    0 0 8px #00ffb3,
+    0 0 20px #00ffb3,
+    0 0 40px rgba(0, 255, 179, 0.8);
+  /* Particle ke around neon light spread hogi. */
+}
+
+
+/* Cyan ring ka moving neon particle. */
+.hero-orbit-two::after {
+  content: ""; /* Second neon particle create karega. */
+
+  position: absolute; /* Ring ke relative position. */
+
+  width: 9px; /* Particle ki width. */
+  height: 9px; /* Particle ki height. */
+
+  top: 0; /* Ring ke upper edge par position. */
+  left: 50%; /* Horizontal center. */
+
+  transform: translate(-50%, -50%);
+  /* Particle ko ring ke edge par set karega. */
+
+  border-radius: 50%; /* Circular particle. */
+
+  background: #00cfff; /* Cyan neon color. */
+
+  box-shadow:
+    0 0 8px #00cfff,
+    0 0 20px #00cfff,
+    0 0 35px rgba(0, 207, 255, 0.8);
+  /* Cyan neon glow effect. */
+}
+
+
+/* Logo ki glow animation. */
+@keyframes logoGlow {
+  from {
+    opacity: 0.55; /* Animation start par soft glow. */
+    transform: scale(0.90); /* Glow thora chota hoga. */
+  }
+
+  to {
+    opacity: 1; /* Animation end par bright glow. */
+    transform: scale(1.12); /* Glow thora expand hoga. */
+  }
+}
+
+
+/* Dono rings ki rotation animation. */
+@keyframes orbitRotate {
+  from {
+    transform: rotate(0deg); /* Rotation start. */
+  }
+
+  to {
+    transform: rotate(360deg); /* Complete rotation. */
+  }
+}
+
+
+/* Logo hover par neon glow intense hogi. */
+.hero-visual:hover .hero-logo-glow {
+  opacity: 1; /* Glow fully visible hogi. */
+
+  filter: blur(45px); /* Glow aur zyada spread hogi. */
+}
+
+
+/* Logo image ko orbit ke upar rakhenge. */
+.hero-logo {
+  position: relative; /* Z-index apply karne ke liye. */
+
+  z-index: 2; /* Logo rings aur glow ke upar rahega. */
+}
+
+
+/* =========================================
+   TABLET RESPONSIVENESS
+   ========================================= */
+
+/* Tablet screen par layout adjust hoga. */
+@media (max-width: 900px) {
+
+  .hero {
+    grid-template-columns: 1fr;
+
+    text-align: center;
+
+    padding: 80px 7%;
+
+    gap: 30px;
+  }
+
+  .hero-content {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+  }
+
+  .hero-description {
+    max-width: 600px;
+  }
+
+  .hero-visual {
+    min-height: 350px;
+  }
+
+  .hero-logo {
+    width: min(80%, 350px);
+  }
+
+  .hero-orbit-one {
+    width: 310px;
+    height: 310px;
+  }
+
+  .hero-orbit-two {
+    width: 370px;
+    height: 370px;
+  }
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+   ========================================= */
+
+/* Mobile phones ke liye layout. */
+@media (max-width: 600px) {
+
+  .hero {
+    padding: 65px 22px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(40px, 11vw, 58px);
+
+    letter-spacing: -2px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-buttons a,
+  .hero-buttons button {
+    padding: 13px 17px;
+
+    font-size: 12px;
+  }
+
+  .hero-visual {
+    min-height: 290px;
+  }
+
+  .hero-logo {
+  width: 180px;
+  height: 180px;
+}
+
+  .hero-orbit-one {
+    width: 260px;
+    height: 260px;
+  }
+
+  .hero-orbit-two {
+    width: 310px;
+    height: 310px;
+  }
+
+  .hero-logo-caption {
+    font-size: 8px;
+
+    letter-spacing: 2px;
+  }
+}
+/* Bahut choti screens (phones) ke liye extra adjustments. */
+@media (max-width: 480px) {
+  .hero {
+    padding: 55px 16px;
+    gap: 24px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(34px, 10vw, 46px);
+    letter-spacing: -1.5px;
+  }
+
+  .hero-description {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+
+  .hero-buttons .magnetic-btn {
+    width: 100%;
+    padding: 13px 16px;
+    font-size: 12px;
+  }
+
+  .hero-visual {
+    min-height: 240px;
+  }
+
+  .hero-logo {
+    width: 150px;
+    height: 150px;
+  }
+
+  .hero-orbit-one {
+    width: 210px;
+    height: 210px;
+  }
+
+  .hero-orbit-two {
+    width: 250px;
+    height: 250px;
+  }
+
+  .hero-creator {
+    font-size: 10px;
+  }
+}

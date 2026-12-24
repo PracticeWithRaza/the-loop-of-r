@@ -1,0 +1,211 @@
+
+/* Main application ka overall layout. */
+.app {
+  width: 100%; /* Website full width cover karegi. */
+  min-height: 100vh; /* Website full screen height legi. */
+  background: #050808; /* Black background. */
+  color: #ffffff; /* White text. */
+}
+
+/* =========================================
+   PRELOADER / SPLASH SCREEN
+   ========================================= */
+
+.preloader-overlay {
+  position: fixed;
+  inset: 0;
+  background: #050808;
+  z-index: 99999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.preloader-content {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.preloader-ring {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.ring-outer {
+  width: 150px;
+  height: 150px;
+  border: 2px solid transparent;
+  border-top-color: #00cfff;
+  border-right-color: rgba(0, 207, 255, 0.2);
+  box-shadow: 0 0 20px rgba(0, 207, 255, 0.2);
+}
+
+.ring-inner {
+  width: 110px;
+  height: 110px;
+  border: 2px solid transparent;
+  border-top-color: #00c98d;
+  border-left-color: rgba(0, 201, 141, 0.2);
+  box-shadow: 0 0 20px rgba(0, 201, 141, 0.2);
+}
+
+.preloader-logo-wrap {
+  position: relative;
+  z-index: 2;
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.preloader-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 0 15px rgba(0, 201, 141, 0.6));
+}
+
+.preloader-text-wrap {
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.preloader-text {
+  color: #00c98d;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.preloader-dots {
+  color: #00cfff;
+  font-size: 16px;
+  font-weight: 900;
+}
+
+/* =========================================
+   SCROLL LOOP INDICATOR
+   ========================================= */
+
+.scroll-loop-indicator {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 50px;
+  height: 50px;
+  z-index: 900;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scroll-loop-svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg); /* Start from top */
+}
+
+.scroll-loop-track {
+  /* Background track stays static */
+}
+
+.scroll-loop-progress {
+  /* Progress ring animates via strokeDashoffset */
+  filter: drop-shadow(0 0 6px rgba(0, 201, 141, 0.6));
+}
+
+.scroll-loop-core {
+  /* Center dot */
+  filter: drop-shadow(0 0 8px rgba(0, 201, 141, 0.8));
+}
+
+.scroll-loop-percent {
+  position: absolute;
+  bottom: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #00c98d;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+/* Minimal version - smaller, cleaner */
+.scroll-loop-minimal {
+  width: 44px;
+  height: 44px;
+  bottom: 20px;
+  right: 20px;
+}
+
+.scroll-loop-minimal .scroll-loop-svg {
+  width: 44px;
+  height: 44px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  .scroll-loop-indicator {
+    display: none; /* Mobile par content ke upar na aaye */
+  }
+
+  .scroll-loop-percent {
+    display: none; /* Hide percentage on mobile */
+  }
+}
+
+/* Reduce motion support */
+@media (prefers-reduced-motion: reduce) {
+  .scroll-loop-indicator {
+    display: none;
+  }
+}
+
+/* Temporary homepage section. */
+.home-placeholder {
+  width: 100%; /* Section full width hoga. */
+  min-height: calc(100vh - 85px); /* Navbar ki height minus karke remaining space. */
+
+  display: flex; /* Flexbox layout enable. */
+  flex-direction: column; /* Elements vertical direction mein. */
+  justify-content: center; /* Content vertically center. */
+  align-items: center; /* Content horizontally center. */
+
+  text-align: center; /* Text center aligned. */
+  padding: 30px; /* Mobile aur desktop spacing. */
+}
+
+/* Main heading. */
+.home-placeholder h1 {
+  color: #ffffff; /* Heading white rakhenge. */
+  font-size: clamp(35px, 6vw, 75px); /* Responsive font size. */
+  font-weight: 900; /* Extra bold typography. */
+  margin-bottom: 15px; /* Neeche spacing. */
+  letter-spacing: 3px; /* Letter spacing. */
+}
+
+/* Tagline styling. */
+.home-placeholder p {
+  color: #b8c5c1; /* Light grey text. */
+  font-size: 18px; /* Text size. */
+}
+
+/* Coming soon text. */
+.home-placeholder .coming-soon {
+  color: #00c98d; /* Emerald green. */
+  margin-top: 25px; /* Upar spacing. */
+  font-size: 14px; /* Text size. */
+  letter-spacing: 2px; /* Futuristic appearance. */
+}

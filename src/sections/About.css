@@ -1,0 +1,196 @@
+/* About section ko homepage ka proper spacing aur dark background de rahe hain. */
+.about-section {
+  position: relative;
+  padding: 120px 8%;
+  background: #070b0b;
+  overflow: hidden;
+}
+
+/* Heading ko center mein align kar rahe hain. */
+.about-heading {
+  max-width: 750px;
+  margin: 0 auto 75px;
+  text-align: center;
+}
+
+/* Small introductory label. */
+.about-label {
+  color: #00c98d;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+/* Main heading. */
+.about-heading h2 {
+  color: #ffffff;
+  font-size: clamp(32px, 5vw, 52px);
+  margin: 20px 0;
+}
+
+.about-heading h2 span,
+.about-description h3 span {
+  color: #00c98d;
+}
+
+/* Heading ke neeche introductory text. */
+.about-heading p {
+  color: #929d9a;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Description aur cards ko two-column layout de rahe hain. */
+.about-content {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 65px;
+  align-items: center;
+  max-width: 1250px;
+  margin: auto;
+}
+
+/* Left side introduction. */
+.about-description h3 {
+  color: #ffffff;
+  font-size: 32px;
+  line-height: 1.4;
+  margin-bottom: 25px;
+}
+
+.about-description p {
+  color: #929d9a;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+/* Creator name ko highlight kar rahe hain. */
+.about-signature {
+  margin-top: 35px;
+  border-left: 3px solid #00c98d;
+  padding-left: 15px;
+}
+
+.about-signature span {
+  color: #929d9a;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.about-signature h4 {
+  color: #00c98d;
+  font-size: 20px;
+  letter-spacing: 2px;
+  margin-top: 7px;
+}
+
+/* Four interest cards ka grid. */
+.interest-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+/* Har interest card ka design. */
+.interest-card {
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(0, 201, 141, 0.15);
+  border-radius: 14px;
+  padding: 28px 22px;
+  transition: 0.3s ease;
+}
+
+/* Hover par card highlight hoga. */
+.interest-card:hover {
+  transform: translateY(-7px);
+  border-color: #00c98d;
+  box-shadow: 0 10px 35px rgba(0, 201, 141, 0.08);
+
+box-shadow:
+    0 4px 15px rgba(0, 201, 141, 0.12),
+    0 4px 15px rgba(0, 201, 141, 0.12),
+    0 8px 35px rgba(0, 201, 141, 0.07), 
+    0 4px 15px rgba(0, 201, 141, 0.12);
+
+}
+
+/* Card icon. */
+.interest-icon {
+  color: #00c98d;
+  margin-bottom: 22px;
+}
+
+/* Card title. */
+.interest-card h4 {
+  color: #ffffff;
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+/* Card description. */
+.interest-card p {
+  color: #929d9a;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Tablet aur mobile screens ke liye responsive layout. */
+@media (max-width: 900px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .about-section {
+    padding: 90px 6%;
+  }
+}
+
+/* Choti mobile screens par cards single column mein honge. */
+@media (max-width: 500px) {
+  .interest-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-heading {
+    margin-bottom: 50px;
+  }
+
+  .about-description h3 {
+    font-size: 27px;
+  }
+}
+/* Bahut choti screens ke liye extra adjustments. */
+@media (max-width: 480px) {
+  .about-section {
+    padding: 80px 16px;
+  }
+
+  .about-heading {
+    margin-bottom: 45px;
+  }
+
+  .about-heading h2 {
+    font-size: clamp(26px, 8vw, 34px);
+  }
+
+  .about-content {
+    gap: 30px;
+  }
+
+  .about-description h3 {
+    font-size: 24px;
+  }
+
+  .about-description p {
+    font-size: 14px;
+  }
+
+  .interest-card {
+    padding: 22px 18px;
+  }
+}
+.about-section {
+  overflow-x: hidden;
+}

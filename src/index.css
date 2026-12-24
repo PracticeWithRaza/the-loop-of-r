@@ -1,0 +1,46 @@
+
+/* Google Fonts se modern typography import kar rahe hain. */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+/* Universal reset: tamam HTML elements ki default spacing remove hogi. */
+* {
+  margin: 0; /* Browser ki default margin remove. */
+  padding: 0; /* Browser ki default padding remove. */
+  box-sizing: border-box; /* Width mein padding aur border bhi include honge. */
+}
+
+/* HTML document ki basic settings. */
+html {
+  scroll-behavior: smooth; /* Navigation links par smooth scrolling hogi. */
+  scroll-padding-top: 90px; /* Navbar ke neeche section heading hide nahi hogi. */
+}
+
+/* Poori website ki body styling. */
+/* Tap highlight remove karne ke liye (mobile browser overlay). */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Mobile double-tap zoom disable karne ke liye. */
+button, a, input, textarea, select {
+  touch-action: manipulation;
+}
+
+body {
+  width: 100%; /* Body full browser width cover karegi. */
+  min-width: 320px; /* Choti mobile screens ke liye minimum width. */
+  min-height: 100vh; /* Body kam az kam full screen height legi. */
+  background-color: #050808; /* Brand ka black background. */
+  color: #ffffff; /* Default text white hoga. */
+  font-family: 'Inter', sans-serif; /* Modern Inter font use hoga. */
+  overflow-x: hidden; /* Horizontal unwanted scrolling band hogi. */
+}
+
+/* React application ka root container. */
+#root {
+  width: 100%; /* Vite ka default max-width restriction remove. */
+  min-height: 100vh; /* React application full screen height legi. */
+  margin: 0; /* Center wali default margin remove. */
+  padding: 0; /* Default padding remove. */
+  max-width: none; /* Root ki maximum width restriction remove. */
+}

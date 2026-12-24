@@ -1,0 +1,258 @@
+/* Explore section ka overall dark futuristic background. */
+.explore-section {
+  position: relative;
+  padding: 120px 8%;
+  background: #050808;
+  overflow: hidden;
+}
+
+/* Heading ko center mein align kar rahe hain. */
+.explore-heading {
+  max-width: 750px;
+  margin: 0 auto 70px;
+  text-align: center;
+}
+
+/* Small green introductory label. */
+.explore-label {
+  color: #00c98d;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+/* Main heading ki styling. */
+.explore-heading h2 {
+  color: #ffffff;
+  font-size: clamp(32px, 5vw, 52px);
+  margin: 20px 0;
+}
+
+.explore-heading h2 span {
+  color: #00c98d;
+}
+
+/* Heading ke neeche description. */
+.explore-heading p {
+  color: #929d9a;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Four cards ke liye responsive grid. */
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  max-width: 1250px;
+  margin: auto;
+}
+
+/* Individual category card ka design. */
+.explore-card {
+  position: relative;
+  min-height: 310px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 30px;
+  border: 1px solid rgba(0, 201, 141, 0.16);
+  border-radius: 18px;
+  background: linear-gradient(
+    145deg,
+    rgba(0, 201, 141, 0.07),
+    rgba(255, 255, 255, 0.015)
+  );
+  overflow: hidden;
+  transition: transform 0.35s ease, border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+/* Card ke background mein subtle neon glow. */
+.explore-card::before {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  right: -80px;
+  top: -80px;
+  border-radius: 50%;
+  background: rgba(0, 201, 141, 0.12);
+  filter: blur(65px);
+  transition: 0.4s ease;
+}
+
+/* Hover par card thora upar move karega. */
+.explore-card:hover {
+  transform: translateY(-9px);
+  border-color: rgba(0, 201, 141, 0.65);
+  box-shadow: 0 15px 45px rgba(0, 201, 141, 0.09);
+
+box-shadow:
+    0 4px 15px rgba(0, 201, 141, 0.12),
+    0 4px 15px rgba(0, 201, 141, 0.12),
+    0 8px 35px rgba(0, 201, 141, 0.07), 
+    0 4px 15px rgba(0, 201, 141, 0.12);
+
+}
+
+/* Hover par background glow increase hoga. */
+.explore-card:hover::before {
+  background: rgba(0, 201, 141, 0.25);
+}
+
+/* Card ke upper portion mein number aur icon. */
+.explore-card-top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Category number. */
+.explore-number {
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+/* Icon ka container. */
+.explore-icon {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #00c98d;
+  background: rgba(0, 201, 141, 0.09);
+  border: 1px solid rgba(0, 201, 141, 0.2);
+  border-radius: 14px;
+}
+
+/* Card content ki positioning. */
+.explore-card-content {
+  position: relative;
+  z-index: 1;
+  margin-top: 35px;
+}
+
+/* Card ka small subtitle. */
+.explore-subtitle {
+  color: #00c98d;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* Category ka title. */
+.explore-card-content h3 {
+  color: #ffffff;
+  font-size: 27px;
+  margin: 12px 0;
+}
+
+/* Category ki description. */
+.explore-card-content p {
+  max-width: 400px;
+  color: #929d9a;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Card ka bottom explore link. */
+.explore-card-bottom {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 25px;
+  color: #00c98d;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* Arrow icon ko hover par move kar rahe hain. */
+.explore-card-bottom svg {
+  transition: transform 0.3s ease;
+}
+
+.explore-card:hover .explore-card-bottom svg {
+  transform: translate(4px, -4px);
+}
+
+/* Section ke end par tagline. */
+.explore-footer-text {
+  margin-top: 65px;
+  text-align: center;
+}
+
+.explore-footer-text span {
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 11px;
+  letter-spacing: 4px;
+}
+
+/* Tablet screens par cards ki spacing adjust hogi. */
+@media (max-width: 900px) {
+  .explore-section {
+    padding: 90px 6%;
+  }
+
+  .explore-card {
+    min-height: 300px;
+    padding: 24px;
+  }
+}
+
+/* Mobile screens par cards single column mein display honge. */
+@media (max-width: 600px) {
+  .explore-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .explore-card {
+    min-height: 280px;
+  }
+
+  .explore-heading {
+    margin-bottom: 45px;
+  }
+
+  .explore-card-content h3 {
+    font-size: 24px;
+  }
+}
+/* Bahut choti screens ke liye extra adjustments. */
+@media (max-width: 480px) {
+  .explore-section {
+    padding: 80px 16px;
+  }
+
+  .explore-heading {
+    margin-bottom: 40px;
+  }
+
+  .explore-heading h2 {
+    font-size: clamp(26px, 8vw, 34px);
+  }
+
+  .explore-card {
+    min-height: 260px;
+    padding: 22px;
+  }
+
+  .explore-card-content h3 {
+    font-size: 22px;
+  }
+
+  .explore-icon {
+    width: 48px;
+    height: 48px;
+  }
+}
+.explore-section {
+  overflow-x: hidden;
+}

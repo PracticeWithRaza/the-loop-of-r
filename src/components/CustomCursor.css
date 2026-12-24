@@ -1,0 +1,26 @@
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 16px;
+  height: 16px;
+  background-color: #00c98d;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: difference; /* Isse cursor background ke hisab se color change karega */
+}
+
+/* Touch screens (mobile/tablet) par custom cursor nahi dikhega. */
+@media (hover: none), (pointer: coarse) {
+  .cursor {
+    display: none;
+  }
+}
+
+/* Choti screens par bhi custom cursor hide. */
+@media (max-width: 900px) {
+  .cursor {
+    display: none !important;
+  }
+}

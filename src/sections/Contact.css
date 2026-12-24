@@ -1,0 +1,531 @@
+/* Contact section ka overall background aur spacing. */
+.contact-section {
+  position: relative;
+  padding: 120px 8%;
+  background: #050808;
+  overflow: hidden;
+}
+
+/* Contact heading ko center mein align kar rahe hain. */
+.contact-heading {
+  max-width: 750px;
+  margin: 0 auto 75px;
+  text-align: center;
+}
+
+/* Small introductory label. */
+.contact-label {
+  color: #00c98d;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+/* Main heading. */
+.contact-heading h2 {
+  color: #ffffff;
+  font-size: clamp(32px, 5vw, 52px);
+  margin: 20px 0;
+}
+
+.contact-heading h2 span {
+  color: #00c98d;
+}
+
+/* Heading description. */
+.contact-heading p {
+  color: #929d9a;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Contact information aur form ka two-column layout. */
+.contact-container {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 65px;
+  max-width: 1250px;
+  margin: auto;
+  align-items: start;
+}
+
+/* Left side contact information. */
+.contact-info {
+  padding-top: 15px;
+}
+
+/* Small section label. */
+.contact-small-label {
+  color: #00c98d;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+/* Contact introduction heading. */
+.contact-info h3 {
+  color: #ffffff;
+  font-size: 34px;
+  line-height: 1.4;
+  margin: 20px 0;
+}
+
+.contact-info h3 span {
+  color: #00c98d;
+}
+
+/* Contact introduction paragraph. */
+.contact-info > p {
+  color: #929d9a;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 35px;
+}
+
+/* Email aur WhatsApp dono contact cards ki common styling. */
+.contact-method {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 18px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(0, 201, 141, 0.15);
+  border-radius: 12px;
+  margin-bottom: 18px;
+}
+
+/* Contact icon container. */
+.contact-method-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #00c98d;
+  background: rgba(0, 201, 141, 0.1);
+  border-radius: 10px;
+}
+
+/* Contact card ke text area ko available space dena. */
+.contact-method > div:nth-child(2) {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Contact card label. */
+.contact-method span {
+  color: #929d9a;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* Contact card heading. */
+.contact-method h4 {
+  color: #ffffff;
+  font-size: 14px;
+  margin-top: 7px;
+}
+
+/* Email card ko clickable link ki tarah style karna. */
+.email-contact {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.email-contact:hover {
+  background: rgba(0, 201, 141, 0.055);
+  border-color: #00c98d;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 25px rgba(0, 201, 141, 0.08);
+}
+
+.email-contact h4 {
+  font-size: 13px;
+  word-break: break-all;
+  transition: color 0.3s ease;
+}
+
+.email-contact:hover h4 {
+  color: #00c98d;
+}
+
+.email-contact p {
+  color: #929d9a;
+  font-size: 11px;
+  line-height: 1.6;
+  margin-top: 5px;
+}
+
+.email-contact > svg {
+  flex-shrink: 0;
+  margin-left: auto;
+  color: #00c98d;
+  transition: transform 0.3s ease;
+}
+
+.email-contact:hover > svg {
+  transform: translate(3px, -3px);
+}
+
+/* WhatsApp card ko clickable link ki tarah style karna. */
+.whatsapp-contact {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* WhatsApp icon ka original green color. */
+.whatsapp-icon {
+  color: #25d366;
+  background: rgba(37, 211, 102, 0.10);
+}
+
+/* WhatsApp card ke description ki styling. */
+.whatsapp-contact p {
+  color: #929d9a;
+  font-size: 11px;
+  line-height: 1.6;
+  margin-top: 5px;
+}
+
+/* WhatsApp arrow ko right side par rakhna. */
+.whatsapp-contact > svg {
+  flex-shrink: 0;
+  margin-left: auto;
+  color: #25d366;
+  transition: transform 0.3s ease;
+}
+
+/* WhatsApp card hover effect. */
+.whatsapp-contact:hover {
+  background: rgba(37, 211, 102, 0.055);
+  border-color: #25d366;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 25px rgba(37, 211, 102, 0.08);
+}
+
+/* Hover par heading green ho jayegi. */
+.whatsapp-contact h4 {
+  transition: color 0.3s ease;
+}
+
+.whatsapp-contact:hover h4 {
+  color: #25d366;
+}
+
+/* Hover par arrow halka move karega. */
+.whatsapp-contact:hover > svg {
+  transform: translate(3px, -3px);
+}
+
+/* Social links ka layout. */
+.contact-socials {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+/* Individual social media link. */
+.contact-social-link {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  color: #00c98d;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(0, 201, 141, 0.12);
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+/* Social link hover effect. */
+.contact-social-link:hover {
+  background: rgba(0, 201, 141, 0.07);
+  border-color: #00c98d;
+  transform: translateX(5px);
+}
+
+/* Social name. */
+.contact-social-link span {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Social username. */
+.contact-social-link p {
+  color: #929d9a;
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+/* Social arrow ko right side push kar rahe hain. */
+.contact-social-link > svg:last-child {
+  margin-left: auto;
+}
+
+/* Availability status. */
+.contact-availability {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 30px;
+  color: #929d9a;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+/* Green availability indicator. */
+.availability-dot {
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  background: #00c98d;
+  border-radius: 50%;
+  box-shadow: 0 0 12px #00c98d;
+}
+
+/* Contact form ka glass-style container. */
+.contact-form-wrapper {
+  padding: 57px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(0, 201, 141, 0.18);
+  border-radius: 18px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+}
+
+/* Form heading. */
+.contact-form-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #00c98d;
+  margin-bottom: 30px;
+}
+
+/* Form heading title. */
+.contact-form-heading h3 {
+  color: #ffffff;
+  font-size: 20px;
+}
+
+/* Form heading description. */
+.contact-form-heading p {
+  color: #929d9a;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+/* Form fields ka layout. */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* Name aur email ke liye two-column layout. */
+.contact-input-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+/* Individual input field. */
+.contact-field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Input labels. */
+.contact-field label {
+  color: #00c98d;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/* Input aur textarea styling. */
+.contact-field input,
+.contact-field textarea {
+  width: 100%;
+  padding: 14px;
+  color: #ffffff;
+  background: rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+  font-size: 13px;
+  transition: 0.3s ease;
+}
+
+/* Input placeholder color. */
+.contact-field input::placeholder,
+.contact-field textarea::placeholder {
+  color: #697570;
+}
+
+/* Input focus par neon border. */
+.contact-field input:focus,
+.contact-field textarea:focus {
+  border-color: #00c98d;
+  box-shadow: 0 0 15px rgba(0, 201, 141, 0.08);
+}
+
+/* Textarea resize control. */
+.contact-field textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+/* Send message button. */
+.contact-submit-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  color: #050808;
+  background: #00c98d;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Button hover effect. */
+.contact-submit-btn:hover {
+  background: #00e5a0;
+  box-shadow: 0 0 25px rgba(0, 201, 141, 0.25);
+  transform: translateY(-2px);
+}
+
+/* Send button disabled state (sending ke waqt). */
+.contact-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Honeypot field: screen par chhupa hua, bots ke liye. */
+.contact-honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Form submission status message. */
+.contact-status {
+  color: #00c98d;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.contact-status.error {
+  color: #ff6b6b;
+}
+
+/* Tablet screens par contact layout single column. */
+@media (max-width: 900px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .contact-section {
+    padding: 90px 6%;
+  }
+}
+
+/* Mobile screens par input fields single column. */
+@media (max-width: 550px) {
+  .contact-input-row {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form-wrapper {
+    padding: 22px;
+  }
+
+  .contact-info h3 {
+    font-size: 28px;
+  }
+
+  .contact-heading {
+    margin-bottom: 50px;
+  }
+
+  /* Mobile par WhatsApp card ki spacing adjust karna. */
+  .whatsapp-contact {
+    gap: 12px;
+    padding: 15px;
+  }
+
+  .whatsapp-contact .contact-method-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .whatsapp-contact h4 {
+    font-size: 13px;
+  }
+}
+/* Bahut choti screens ke liye extra adjustments. */
+@media (max-width: 480px) {
+  .contact-section {
+    padding: 80px 16px;
+  }
+
+  .contact-heading {
+    margin-bottom: 40px;
+  }
+
+  .contact-heading h2 {
+    font-size: clamp(26px, 8vw, 34px);
+  }
+
+  .contact-container {
+    gap: 35px;
+  }
+
+  .contact-info h3 {
+    font-size: 24px;
+  }
+
+  .contact-method {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .contact-method-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .contact-form-wrapper {
+    padding: 20px 16px;
+  }
+
+  .contact-submit-btn {
+    padding: 13px;
+    font-size: 12px;
+  }
+}
+.contact-section {
+  overflow-x: hidden;
+}
