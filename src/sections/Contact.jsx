@@ -90,7 +90,8 @@ function Contact() {
 
       try {
         const response = await fetch(
-          `https://formsubmit.co/ajax/${CONTACT_EMAIL}`,
+         // Purana activated FormSubmit token use kar rahe hain.
+            "https://formsubmit.co/ajax/40f78306d3e336c96e570b4a2202204e",
           {
             method: "POST",
             headers: {
