@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://the-loop-of-r.raza-edustudent.workers.dev/sitemap.xml
