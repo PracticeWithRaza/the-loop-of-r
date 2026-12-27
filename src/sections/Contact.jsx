@@ -11,9 +11,10 @@ import {
 
 import "./Contact.css";
 
-// Web3Forms access key .env file se aati hai (VITE_WEB3FORMS_KEY).
-// Key na ho to form email par fallback karta hai.
-const WEB3FORMS_KEY = import.meta.env.VITE_WEB3FORMS_KEY;
+// Web3Forms access key. Ye key public hoti hai, isliye code mein rakhi hai.
+// Agar .env mein VITE_WEB3FORMS_KEY ho to wo pehle use hogi.
+const WEB3FORMS_KEY =
+  import.meta.env.VITE_WEB3FORMS_KEY || "88bbbad8-d908-4bc7-bcdc-d00a81b44c13";
 
 // Public email address (email account create hone ke baad yehi use hoga).
 const CONTACT_EMAIL = "theloopofr.official@gmail.com";
