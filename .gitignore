@@ -25,6 +25,4 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
-# CSIS office ka confidential project data upload nahi karna
-public/videos/csis-office-management*
-src/assets/projects/csis-office-management/
+

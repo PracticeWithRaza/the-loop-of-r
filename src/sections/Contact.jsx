@@ -81,59 +81,23 @@ function Contact() {
       return;
     }
 
-    // Agar Web3Forms key nahi hai to FormSubmit.co fallback use karo.
-    // Pehli submission par recipient email par ek confirmation aati hai;
-    // confirm hone ke baad submissions direct email par aayengi.
+        // Agar Web3Forms key set nahi hai to user ka email app khol kar
+    // message pehle se bhari hui email dikhao (koi activation nahi chahiye).
     if (!WEB3FORMS_KEY) {
-      setSending(true);
-      setStatus({ type: "", text: "" });
+      const mailtoLink = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
+        `Portfolio: ${cleanData.subject}`
+      )}&body=${encodeURIComponent(
+        `Name: ${cleanData.name}\nEmail: ${cleanData.email}\n\n${cleanData.message}`
+      )}`;
 
-      try {
-        const response = await fetch(
-         // Purana activated FormSubmit token use kar rahe hain.
-            "https://formsubmit.co/ajax/40f78306d3e336c96e570b4a2202204e",
-          {
-            method: "POST",
-            headers: {
-              "Content-Type": "application/json",
-              Accept: "application/json",
-            },
-            body: JSON.stringify({
-              name: cleanData.name,
-              email: cleanData.email,
-              subject: `Portfolio: ${cleanData.subject}`,
-              message: cleanData.message,
-              _captcha: "false",
-            }),
-          }
-        );
-
-        const result = await response.json();
-
-        if (result.success === "true" || result.success === true) {
-          setStatus({
-            type: "success",
-            text: "Message sent successfully. I will get back to you soon.",
-          });
-          setFormData(initialForm);
-        } else {
-          setStatus({
-            type: "error",
-            text:
-              result.message ||
-              `Message could not be sent. Please email me at ${CONTACT_EMAIL}.`,
-          });
-        }
-      } catch {
-        setStatus({
-          type: "error",
-          text: `Network error. Please email me directly at ${CONTACT_EMAIL}.`,
-        });
-      } finally {
-        setSending(false);
-      }
+      window.location.href = mailtoLink;
+      setStatus({
+        type: "success",
+        text: `Opening your email app. If it does not open, email me at ${CONTACT_EMAIL}.`,
+      });
       return;
     }
+
 
     setSending(true);
     setStatus({ type: "", text: "" });
